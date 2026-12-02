@@ -22,20 +22,12 @@ cp .env.example .env
 
 ## Adding a day
 
-Scaffold the day with `npm run new-day -- 3`, then implement `part1` and `part2` in
-`src/day03/index.ts` and add the puzzle sample to `inputs/day03.sample.txt`. Tests use
-the sample input via `loadInput`:
-
-```ts
-import { loadInput } from "../lib/input.ts";
-import { part1 } from "./index.ts";
-
-const sample = await loadInput(3, { sample: true });
-```
 
 ```sh
+npm run new-day -- 3
 npm run fetch-input -- 3
-npm run solve -- 3 --sample
+# code solutions
+npm run test
 npm run solve -- 3
 ```
 
