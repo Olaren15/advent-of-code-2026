@@ -1,0 +1,10 @@
+node_modules/
+coverage/
+
+# Puzzle inputs are personal; samples are kept.
+inputs/day*.txt
+!inputs/day*.sample.txt
+
+.env
+*.log
+.DS_Store

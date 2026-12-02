@@ -1,0 +1,7 @@
+node_modules/
+coverage/
+
+# Puzzle inputs are data, formatting them would corrupt solutions.
+inputs/
+
+package-lock.json
