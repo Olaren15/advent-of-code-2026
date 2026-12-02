@@ -10,6 +10,6 @@ describe("day 01", () => {
   });
 
   it("solves part 2 on the sample", () => {
-    expect(part2(sample)).toBe(0);
+    expect(part2(sample)).toBe(193050);
   });
 });
