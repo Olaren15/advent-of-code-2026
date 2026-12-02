@@ -6,22 +6,11 @@ Solutions for advent of code 2026 in typescript
 
 ```sh
 npm install
+# Add aoc cookie
 cp .env.example .env
 ```
 
-## Commands
-
-| Command                        | What it does                         |
-| ------------------------------ | ------------------------------------ |
-| `npm run new-day -- <day>`     | Scaffold `src/dayNN/` from templates |
-| `npm run solve -- <day>`       | Run a day on `inputs/dayNN.txt`      |
-| `npm test`                     | Test day solutions on sample inputs  |
-| `npm run fetch-input -- <day>` | Download the puzzle input            |
-| `npm run format`               | Format / verify formatting           |
-| `npm run lint` / `lint:fix`    | Lint / auto-fix                      |
-
 ## Adding a day
-
 
 ```sh
 npm run new-day -- 3
